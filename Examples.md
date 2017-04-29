@@ -64,12 +64,11 @@ def greet(person: String, from hometown: String) -> String:
 greet("Jake", from: "State Farm")
 ```
 
-Note that argument labels in a function (`from` in the above example) are *required*.
+Note that when argument labels (`from` in the above example) are present in a function definition, they are *required* when calling the function.
 
 ## Sample 5
 
-Argument labels do not have to be given in function definitions, though. If they are not present, then the argument
-label is not required when calling the function:
+Argument labels do not *have* to be given in function definitions, though. If they are not present, then the argument label is not required when calling the function:
 
 ```viper
 def greet(person: String, hometown: String) -> String:
