@@ -16,7 +16,7 @@ def fibonacci(n: Int) -> Int:
 Algebraic data types are supported.
 
 ```viper
-data Tree a:
+data Tree(a):
     Leaf a
     Branch (Tree a) (Tree a)
 ```
