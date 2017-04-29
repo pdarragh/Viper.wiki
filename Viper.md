@@ -1,0 +1,1 @@
+Viper is a pet project of mine. I like Python a lot, but there are a few ways that I would like to "improve" it. Some of these changes are too radical to be incorporated into Python proper, so instead I decided I wanted to write my own language. We'll see how it goes.
