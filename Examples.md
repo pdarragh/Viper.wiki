@@ -31,15 +31,15 @@ interface Shape:
     
 Shape Circle:
     def init(radius: Int):
-        self.radius = radius
+        self.radius: Int = radius
     
     def get_area() -> Float:
         return PI * (self.radius ^ 2)
 
 Shape Quadrilateral:
     def init(length: Int, width: Int):
-        self.length = length
-        self.width = width
+        self.length: Int = length
+        self.width: Int = width
         
     def get_area() -> Float:
         return self.length * self.width
@@ -49,8 +49,8 @@ Quadrilateral Rectangle:
 
 Quadrilateral Square:
     def init(side: Int):
-        self.length = side
-        self.width = side
+        self.length: Int = side
+        self.width: Int = side
 ```
 
 ## Sample 4
