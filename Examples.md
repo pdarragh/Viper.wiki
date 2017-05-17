@@ -5,10 +5,10 @@ Below you will find various example code of the future Viper language.
 A recursive fibonacci number generator. This is almost just Python, but the types are capitalized.
 
 ```viper
-def fibonacci(n: Int) -> Int:
+def fib(n: Int) -> Int:
     if n == 1 or n == 2:
         return 1
-    return fibonacci(n - 1) + fibonacci(n - 2)
+    return fib(n - 1) + fib(n - 2)
 ```
 
 ## Sample 2
@@ -28,19 +28,19 @@ Interfaces can be used as types.
 ```viper
 interface Shape:
     def get_area() -> Float
-    
+
 Shape Circle:
     def init(radius: Int):
         self.radius: Int = radius
-    
+
     def get_area() -> Float:
-        return PI * (self.radius ^ 2)
+        return pi * (self.radius ^ 2)
 
 Shape Quadrilateral:
     def init(length: Int, width: Int):
         self.length: Int = length
         self.width: Int = width
-        
+
     def get_area() -> Float:
         return self.length * self.width
 
